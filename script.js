@@ -1,6 +1,5 @@
 const translations = {
   ar: {
-    status: "متاح للتواصل",
     name: "عبده وليد",
     roleLine: "باريستا ☕ • طالب بكلية التمريض 🩺",
     ctaWhatsapp: "تواصل واتساب",
@@ -14,7 +13,6 @@ const translations = {
     savedToast: "تم تحميل كارت جهة الاتصال!"
   },
   en: {
-    status: "Available",
     name: "Abdo Waleed",
     roleLine: "Barista ☕ • Nursing Student 🩺",
     ctaWhatsapp: "WhatsApp",

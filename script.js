@@ -1,7 +1,6 @@
 const translations = {
   ar: {
     name: "عبده وليد",
-    roleLine: "باريستا ☕ • طالب بكلية التمريض 🩺",
     ctaWhatsapp: "تواصل واتساب",
     ctaSave: "حفظ الرقم",
     phoneLabel: "رقم الموبايل",
@@ -14,7 +13,6 @@ const translations = {
   },
   en: {
     name: "Abdo Waleed",
-    roleLine: "Barista ☕ • Nursing Student 🩺",
     ctaWhatsapp: "WhatsApp",
     ctaSave: "Save Contact",
     phoneLabel: "Mobile Number",

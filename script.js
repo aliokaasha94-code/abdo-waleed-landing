@@ -7,7 +7,6 @@ const translations = {
     copyPhone: "نسخ",
     waSub: "مراسلة سريعة على واتساب",
     fbSub: "الصفحة الشخصية",
-    footerText: "عبده وليد • 2026",
     copiedToast: "تم نسخ الرقم: 01001323710",
     savedToast: "تم تحميل كارت جهة الاتصال!"
   },
@@ -19,7 +18,6 @@ const translations = {
     copyPhone: "Copy",
     waSub: "Direct WhatsApp Chat",
     fbSub: "Personal Profile",
-    footerText: "Abdo Waleed • 2026",
     copiedToast: "Number copied: 01001323710",
     savedToast: "Contact card downloaded!"
   }

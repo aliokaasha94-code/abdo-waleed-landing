@@ -24,98 +24,103 @@
     </button>
   </header>
 
-  <main class="bento-container">
-    <!-- Hero Profile Card -->
-    <section class="card hero-card">
-      <div class="hero-media">
+  <main class="bento-grid">
+    <!-- Tile 1: Hero Profile (2x2 on desktop, 2x1 on mobile) -->
+    <section class="tile hero-tile">
+      <div class="hero-top">
         <div class="avatar-ring">
           <img src="assets/abdo.jpg" alt="عبده وليد - Abdo Waleed" class="avatar-img" />
         </div>
-        <span class="status-pill" data-i18n="status">متاح للتواصل</span>
-      </div>
-
-      <div class="hero-content">
-        <div class="badges-row">
-          <span class="role-badge barista-badge" data-i18n="roleBarista">☕ باريستا محترف</span>
-          <span class="role-badge nursing-badge" data-i18n="roleNursing">🩺 طالب كلية تمريض</span>
-        </div>
-
-        <h1 class="hero-name" data-i18n="name">عبده وليد</h1>
-        <p class="hero-handle">@1abdo.waleed.777</p>
-
-        <p class="hero-bio" data-i18n="bio">
-          بجمع بين شغف تحضير القهوة المختصة والالتزام والدقة في دراسة التمريض. دائماً بسعى لتقديم أحسن جودة سواء ورا البار أو في المجال الطبي.
-        </p>
-
-        <div class="hero-actions">
-          <a href="https://wa.me/201001323710" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
-            <svg viewBox="0 0 24 24" class="icon" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
-            <span data-i18n="ctaWhatsapp">تواصل واتساب</span>
-          </a>
-
-          <button id="saveContactBtn" type="button" class="btn btn-secondary">
-            <svg viewBox="0 0 24 24" class="icon" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><line x1="19" y1="8" x2="19" y2="14"/><line x1="22" y1="11" x2="16" y2="11"/></svg>
-            <span data-i18n="ctaSave">حفظ الرقم</span>
-          </button>
+        <div class="hero-id">
+          <span class="status-pill" data-i18n="status">متاح للتواصل</span>
+          <h1 class="hero-name" data-i18n="name">عبده وليد</h1>
+          <p class="hero-handle" dir="ltr">@1abdo.waleed.777</p>
         </div>
       </div>
-    </section>
 
-    <!-- Phone & Quick Copy Card -->
-    <section class="card contact-card">
-      <div class="card-header">
-        <span class="card-kicker" data-i18n="phoneKicker">رقم الموبايل والواتساب</span>
-        <span class="card-icon espresso-icon">📞</span>
+      <div class="badges-row">
+        <span class="role-badge barista-badge" data-i18n="roleBarista">☕ باريستا محترف</span>
+        <span class="role-badge nursing-badge" data-i18n="roleNursing">🩺 طالب كلية تمريض</span>
       </div>
-      <div class="phone-display" dir="ltr">0100 132 3710</div>
-      <div class="contact-actions">
-        <a href="tel:+201001323710" class="mini-btn" data-i18n="callNow">اتصال مباشر</a>
-        <button id="copyPhoneBtn" type="button" class="mini-btn ghost" data-i18n="copyPhone">نسخ الرقم</button>
-      </div>
-    </section>
 
-    <!-- Social Links Grid -->
-    <section class="card social-card">
-      <div class="card-header">
-        <span class="card-kicker" data-i18n="socialKicker">حسابات السوشيال ميديا</span>
-        <span class="card-icon">🌐</span>
-      </div>
-      <div class="social-list">
-        <a href="https://www.instagram.com/1abdo.waleed.777/" target="_blank" rel="noopener noreferrer" class="social-item ig">
-          <div class="social-meta">
-            <span class="social-title">Instagram</span>
-            <span class="social-sub" dir="ltr">@1abdo.waleed.777</span>
-          </div>
-          <span class="arrow">↗</span>
+      <p class="hero-bio" data-i18n="bio">
+        بجمع بين شغف القهوة المختصة والالتزام والدقة في دراسة التمريض. دائماً بسعى لأحسن جودة ورا البار وفي المجال الطبي.
+      </p>
+
+      <div class="hero-actions">
+        <a href="https://wa.me/201001323710" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+          <svg viewBox="0 0 24 24" class="icon" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+          <span data-i18n="ctaWhatsapp">واتساب</span>
         </a>
 
-        <a href="https://www.facebook.com/share/1GCdqpiWdW/" target="_blank" rel="noopener noreferrer" class="social-item fb">
-          <div class="social-meta">
-            <span class="social-title">Facebook</span>
-            <span class="social-sub" data-i18n="fbSub">الصفحة الشخصية</span>
-          </div>
-          <span class="arrow">↗</span>
-        </a>
-
-        <a href="https://wa.me/qr/VW3CODNR4K4BA1" target="_blank" rel="noopener noreferrer" class="social-item wa">
-          <div class="social-meta">
-            <span class="social-title">WhatsApp</span>
-            <span class="social-sub" dir="ltr">+20 100 132 3710</span>
-          </div>
-          <span class="arrow">↗</span>
-        </a>
+        <button id="saveContactBtn" type="button" class="btn btn-secondary">
+          <svg viewBox="0 0 24 24" class="icon" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><line x1="19" y1="8" x2="19" y2="14"/><line x1="22" y1="11" x2="16" y2="11"/></svg>
+          <span data-i18n="ctaSave">حفظ الرقم</span>
+        </button>
       </div>
     </section>
 
-    <!-- Barista Craft Card -->
-    <article class="card craft-card barista-theme">
-      <div class="card-header">
-        <span class="card-kicker" data-i18n="baristaKicker">مجال العمل</span>
-        <span class="card-icon">☕</span>
+    <!-- Tile 2: Phone & Copy (1x1) -->
+    <section class="tile mini-tile phone-tile">
+      <div class="tile-head">
+        <span class="tile-icon">📞</span>
+        <button id="copyPhoneBtn" type="button" class="chip-btn" data-i18n="copyPhone">نسخ</button>
       </div>
-      <h2 class="card-title" data-i18n="baristaTitle">باريستا وصانع قهوة</h2>
-      <p class="card-desc" data-i18n="baristaDesc">
-        تحضير الإسبريسو، مشروبات القهوة المختصة، اللاتيه آرت، والمشروبات الباردة بنفس وطعم مظبوط وسرعة في التنفيذ.
+      <div class="tile-body">
+        <span class="tile-kicker" data-i18n="phoneKicker">رقم الموبايل</span>
+        <a href="tel:+201001323710" class="phone-link" dir="ltr">0100 132 3710</a>
+      </div>
+      <a href="tel:+201001323710" class="tile-foot-link" data-i18n="callNow">اتصال مباشر ↗</a>
+    </section>
+
+    <!-- Tile 3: WhatsApp Direct (1x1) -->
+    <a href="https://wa.me/qr/VW3CODNR4K4BA1" target="_blank" rel="noopener noreferrer" class="tile mini-tile wa-tile">
+      <div class="tile-head">
+        <span class="tile-icon badge-wa">WA</span>
+        <span class="arrow">↗</span>
+      </div>
+      <div class="tile-body">
+        <span class="tile-kicker" data-i18n="waKicker">مراسلة فورية</span>
+        <div class="tile-title">WhatsApp</div>
+      </div>
+      <span class="tile-sub" dir="ltr">+20 100 132 3710</span>
+    </a>
+
+    <!-- Tile 4: Instagram (1x1) -->
+    <a href="https://www.instagram.com/1abdo.waleed.777/" target="_blank" rel="noopener noreferrer" class="tile mini-tile ig-tile">
+      <div class="tile-head">
+        <span class="tile-icon badge-ig">IG</span>
+        <span class="arrow">↗</span>
+      </div>
+      <div class="tile-body">
+        <span class="tile-kicker" data-i18n="igKicker">إنستجرام</span>
+        <div class="tile-title">Instagram</div>
+      </div>
+      <span class="tile-sub truncate" dir="ltr">@1abdo.waleed.777</span>
+    </a>
+
+    <!-- Tile 5: Facebook (1x1) -->
+    <a href="https://www.facebook.com/share/1GCdqpiWdW/" target="_blank" rel="noopener noreferrer" class="tile mini-tile fb-tile">
+      <div class="tile-head">
+        <span class="tile-icon badge-fb">FB</span>
+        <span class="arrow">↗</span>
+      </div>
+      <div class="tile-body">
+        <span class="tile-kicker" data-i18n="fbKicker">فيسبوك</span>
+        <div class="tile-title">Facebook</div>
+      </div>
+      <span class="tile-sub" data-i18n="fbSub">الصفحة الشخصية</span>
+    </a>
+
+    <!-- Tile 6: Barista Craft (2x1) -->
+    <article class="tile craft-tile barista-theme">
+      <div class="tile-head">
+        <span class="tile-kicker" data-i18n="baristaKicker">مجال العمل</span>
+        <span class="tile-emoji">☕</span>
+      </div>
+      <h2 class="craft-title" data-i18n="baristaTitle">باريستا وصانع قهوة</h2>
+      <p class="craft-desc" data-i18n="baristaDesc">
+        تحضير الإسبريسو، القهوة المختصة، اللاتيه آرت، والمشروبات الباردة بنفس وطعم مظبوط وسرعة في التنفيذ.
       </p>
       <div class="tags-wrap">
         <span class="tag" data-i18n="tag1">إسبريسو</span>
@@ -124,15 +129,15 @@
       </div>
     </article>
 
-    <!-- Nursing Student Card -->
-    <article class="card craft-card nursing-theme">
-      <div class="card-header">
-        <span class="card-kicker" data-i18n="nursingKicker">الدراسة الأكاديمية</span>
-        <span class="card-icon">🩺</span>
+    <!-- Tile 7: Nursing Student (2x1) -->
+    <article class="tile craft-tile nursing-theme">
+      <div class="tile-head">
+        <span class="tile-kicker" data-i18n="nursingKicker">الدراسة الأكاديمية</span>
+        <span class="tile-emoji">🩺</span>
       </div>
-      <h2 class="card-title" data-i18n="nursingTitle">طالب بكلية التمريض</h2>
-      <p class="card-desc" data-i18n="nursingDesc">
-        ببني مستقبلي في المجال الطبي مع الالتزام بالمعايير الصحية، سرعة البديهة، والتعامل الإنساني الراقي مع كل الناس.
+      <h2 class="craft-title" data-i18n="nursingTitle">طالب بكلية التمريض</h2>
+      <p class="craft-desc" data-i18n="nursingDesc">
+        ببني مستقبلي في المجال الطبي مع الالتزام بالمعايير الصحية، سرعة البديهة، والتعامل الإنساني الراقي.
       </p>
       <div class="tags-wrap">
         <span class="tag" data-i18n="tag4">رعاية صحية</span>
